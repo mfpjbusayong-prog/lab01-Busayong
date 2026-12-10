@@ -5,75 +5,119 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>PlantPal</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           rel="stylesheet"
           integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
           crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
         <div class="container">
-            <a class="navbar-brand" href="#">PlantPal</a>
+            <a class="navbar-brand" href="index.html"><i class="bi bi-flower1"></i> PlantPal</a>
 
-            <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#mainNav"
-                    aria-controls="mainNav" aria-expanded="false"
-                    aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNav" aria-controls="mainNav"
+                    aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse" id="mainNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <header class="bg-light text-center py-5">
-        <div class="container">
-            <h1 class="display-5 fw-bold">Welcome to PlantPal</h1>
-            <p class="lead">PlantPal helps you track watering and care schedules for all your houseplants.</p>
-            <a href="#" class="btn btn-primary btn-lg">Get Started</a>
+    <header class="hero text-center py-5">
+        <div class="container py-4">
+            <span class="hero-badge mb-3"><i class="bi bi-droplet-half"></i> Smart plant care</span>
+            <h1 class="display-4 fw-bold mt-3">Welcome to PlantPal</h1>
+            <p class="lead mx-auto" style="max-width: 600px;">
+                PlantPal helps you track watering and care schedules for your houseplants.
+            </p>
+            <a href="#plants" class="btn btn-primary btn-lg me-2">Get Started</a>
+            <a href="#about" class="btn btn-outline-dark btn-lg rounded-pill">Learn More</a>
         </div>
     </header>
 
-    <main class="container my-5">
-        <div class="row g-3">
+    <main class="container my-5" id="plants">
+        <h2 class="section-title text-center mb-5">Popular Houseplants</h2>
+
+        <div class="row g-4">
+
             <div class="col-12 col-md-6 col-lg-4">
                 <div class="card h-100">
-                    <div class="card-body">
+                    <div class="card-body p-4">
+                        <div class="icon-circle mb-3"><i class="bi bi-flower1"></i></div>
                         <h5 class="card-title">Snake Plant</h5>
                         <p class="card-text">Water every 2 weeks. Low light is fine.</p>
+                        <span class="badge rounded-pill text-bg-success">Easy care</span>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-6 col-lg-4">
                 <div class="card h-100">
-                    <div class="card-body">
+                    <div class="card-body p-4">
+                        <div class="icon-circle mb-3"><i class="bi bi-flower2"></i></div>
                         <h5 class="card-title">Monstera</h5>
                         <p class="card-text">Water weekly. Needs bright, indirect light.</p>
+                        <span class="badge rounded-pill text-bg-warning">Medium care</span>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-6 col-lg-4">
                 <div class="card h-100">
-                    <div class="card-body">
+                    <div class="card-body p-4">
+                        <div class="icon-circle mb-3"><i class="bi bi-brightness-high"></i></div>
                         <h5 class="card-title">Aloe Vera</h5>
                         <p class="card-text">Water every 3 weeks. Needs direct sunlight.</p>
+                        <span class="badge rounded-pill text-bg-success">Easy care</span>
                     </div>
                 </div>
             </div>
+
         </div>
     </main>
 
-    <footer class="bg-dark text-white text-center py-3">
-        <p class="mb-0">&copy; 2026 PlantPal Group. All rights reserved.</p>
+    <section class="py-5" id="about" style="background-color: var(--brand-soft);">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Why PlantPal?</h2>
+            <div class="row g-4 text-center">
+                <div class="col-12 col-md-4">
+                    <div class="icon-circle mx-auto mb-3 bg-white"><i class="bi bi-bell"></i></div>
+                    <h5>Watering Reminders</h5>
+                    <p>Never forget to water your plants again.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="icon-circle mx-auto mb-3 bg-white"><i class="bi bi-calendar-check"></i></div>
+                    <h5>Care Schedules</h5>
+                    <p>See the right care steps for each plant.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="icon-circle mx-auto mb-3 bg-white"><i class="bi bi-heart"></i></div>
+                    <h5>Healthy Plants</h5>
+                    <p>Help your plants grow strong and green.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-0">&copy; 2026 PlantPal. All rights reserved.</p>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
